@@ -40,3 +40,23 @@ trust.length <= 10000
 trust[i] are all different
 trust[i][0] != trust[i][1]
 1 <= trust[i][0], trust[i][1] <= N
+
+
+## solution:
+
+we just need to maintain 2 arrays:
+ 1. Those who trust the people - 
+ 2. The person who are trusted
+
+so make the array length to same as the number of people and fill with 0
+now start loop and fetch the array value
+to keep the indexes correct just reduce the numbers by 1
+now increase those indexes of two new array we created with reduced number
+so now we exactly know how many people are trusted and how many people trust other
+
+so now we just have to check that person from 1st list who does not trust any one ie. the value must be 0
+and in the 2nd array we need to find that value which is 1 less than number of people
+
+else return -1
+
+
